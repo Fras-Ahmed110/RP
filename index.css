@@ -1,0 +1,184 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-y: auto;
+}
+
+body {
+  background-image: url('back.1.jpeg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+  min-height: 200vh;
+}
+
+.page {
+  min-height: 200vh;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+}
+
+.hero {
+  padding: 48px 24px;
+}
+
+.content {
+  padding: 24px;
+  max-width: 900px;
+  line-height: 1.8;
+  margin-top: 100px; /* ينزل كل المحتوى مرة واحدة */
+}
+
+h1 {
+  color: white;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.text1 {
+  font-size: 20px;
+  color: white;
+  margin-top: 10px;
+}
+
+.btn {
+display: inline-block;
+  background-color: midnightblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn:hover{
+  background-color: red;
+}
+h2 {
+  color: blueviolet;
+  font-size: x-large;
+}
+
+.content p {
+  font-size: x-large;
+  color: red;
+  font-weight: bold;
+}
+
+
+.download-container {
+  color: white;
+  text-align: right;
+  margin-right: 70px;
+  margin-top: -350px;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn1 {
+  display: inline-block;
+  background-color: midnightblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+.btn1:hover{
+ background-color: red;
+}
+
+.download-container img {
+  display: block;
+  margin: 10px auto;
+  width: 200px;
+  
+}
+
+
+
+@media (max-width: 600px) {
+  .content {
+    padding: 12px;
+    margin-top: 50px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .text1 {
+    color: cyan;
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+  }
+
+  h2, .content p {
+    font-size: 18px;
+    text-align: center;
+  }
+}
+
+.text9{
+ font-size: 20px;
+  color: black;
+  
+}
+
+
+
+.my-btn0 {
+  display: inline-block;
+  background-color: midnightblue;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.my-btn0:hover {
+  background-color: red; /* لون عند الوقوف */
+  transform: scale(1.05); /* تكبير بسيط */
+}
+
+
+
+li{
+  color: red;
+  font-size: 20px;
+}   
+
+
+
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    .btn {
+        display: block;
+        width: 100%;
+        padding: 15px;
+    }
+}
